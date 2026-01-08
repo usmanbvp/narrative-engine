@@ -1,0 +1,23 @@
+# Django database
+db.sqlite3
+
+# Media uploads
+media/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.env
+.venv
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
