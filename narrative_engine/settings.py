@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'posts',
     'engagement',
     'core',
+    'django_extensions'
 ]
 
 MIDDLEWARE = [
